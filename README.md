@@ -209,3 +209,9 @@ After login and field creation:
 - React Leaflet (interactive grid map)
 - Docker + docker-compose
 - JWT authentication (python-jose + passlib)
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
